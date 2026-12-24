@@ -123,7 +123,6 @@ and monitoring with **Datadog**. On the front end, **Angular**, **React** and **
 <img src="./assets/metrics.svg" width="100%" alt="Métricas do GitHub" />
 
 <img src="./assets/metrics-calendar.svg" width="78%" alt="Calendário de contribuições isométrico" />
-<img src="./assets/metrics-calendar.svg" width="56%" alt="Calendário de contribuições isométrico" />
 
 <br><br>
 
